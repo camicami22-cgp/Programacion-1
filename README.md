@@ -1,24 +1,62 @@
+# Programación 1
 
-# Programacion 1
+Este repositorio contiene los programas y ejercicios que he realizado durante la materia de Programación 1.
 
-Este repositorio contiene los programas y ejercicios desarrollados durante la materia de Programacion 1.
+## Contenido
 
-## Programas incluidos
+| Programa | Descripción |
+| --- | --- |
+| BlackJack/BlackJack.psc | Juego de cartas BlackJack. |
+| Calificaciones/CalificacionesTarea2.psc | Calcula el promedio deseado. |
+| CURP/GeneradorCURP_Optimo.psc | Genera una CURP con los datos del usuario. |
+| Figuras/FigurasTarea4.py | Crea figuras según las opciones del usuario. |
+| IMC/CalculadoraIMC.psc | Calcula el IMC del usuario. |
+| Paso 17/PrimerExamen.psc | Determina el día de la semana de una fecha. |
 
-### IMC
-Programa que calcula el IMC del usuario.
+## Requisitos
 
-### Calificaciones
-Programa que calcula el promedio deseado del usuario.
+- Tener instalado Python 3.
+- Tener acceso al repositorio Programacion-1.
 
-### CURP
-Programa que obtiene datos del usuario y los convierte en su CURP.
+## Cómo ejecutar los programas
+
+Para ejecutar los programas se debe abrir la terminal y utilizar el comando correspondiente.
 
 ### Figuras
-Programa que obtiene una cantidad deseada del usuario y los convierte en figuras elegidas por el usuario.
 
-### BlackJack
-Programa que crea un juego de cartas llamado BlackJack.
+Este programa permite crear diferentes figuras dependiendo de la opción que elija el usuario.
 
-### PrimerExamen
-Programa que determina el día de la semana de una fecha.
+Se necesita tener instalado Python 3.
+
+El archivo se encuentra en la carpeta Figuras.
+
+Para ejecutarlo se utiliza el siguiente comando:
+
+```bash
+python3 Figuras/FigurasTarea4.py
+
+## Ejemplo de funcionamiento
+
+Al ejecutar el programa se muestran diferentes opciones de figuras para que el usuario elija una.
+
+En este ejemplo se seleccionó la opción 1, con una dimensión de 7 y utilizando el símbolo *.
+
+Elige una opción (1-10): 1
+Ingresa la dimensión (impar y mayor o igual a 5): 7
+Ingresa el símbolo que quieres usar (ej. *): *
+
+--- Reloj de arena relleno ---
+*******
+ *****
+  ***
+   *
+  ***
+ *****
+*******
+
+```
+![Ejecución del programa](capturas/ejecucion.png)
+
+## Autor
+
+Camila Galindo Páramo.
