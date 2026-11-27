@@ -4,6 +4,7 @@
 #Fecha: 04/11/2026
 
 def pedir_dimension():
+    # Solicita y valida las dimensiones de la figura
     #Filtro para solicitar y validar que la dimensión sea un número impar mayor o igual a 5
     while True:
         try:

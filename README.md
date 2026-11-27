@@ -10,7 +10,7 @@ Este repositorio contiene los programas y ejercicios que he realizado durante la
 | `BlackJack/BlackJack.psc` | Juego de cartas BlackJack. |
 | `Calificaciones/CalificacionesTarea2.psc` | Calcula el promedio deseado. |
 | `CURP/GeneradorCURP_Optimo.psc` | Genera una CURP con los datos del usuario. |
-| `Figuras/FigurasTarea4.py` | Crea figuras según las opciones del usuario. |
+| `Figuras/FigurasTarea4 1.py` | Crea figuras según las opciones del usuario. |
 | `IMC/CalculadoraIMC.psc` | Calcula el IMC del usuario. |
 | `Paso 17/PrimerExamen.psc` | Determina el día de la semana de una fecha. |
 
@@ -31,12 +31,12 @@ Este programa permite crear diferentes figuras dependiendo de la opción que eli
 **Requisitos:**
 - Tener instalado Python 3.
 
-**Ubicación:** `Figuras/FigurasTarea4.py`
+**Ubicación:** `Figuras/FigurasTarea4 1.py`
 
 **Para ejecutarlo:**
 
 ```bash
-python3 Figuras/FigurasTarea4.py
+python3 "Figuras/FigurasTarea4 1.py"
 ```
 
 ## Ejemplo de funcionamiento
